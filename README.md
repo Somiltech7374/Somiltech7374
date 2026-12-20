@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I’m Somil
 
-<!--
-**Somiltech7374/Somiltech7374** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an accounting student in Canada. I build tools that let people change one assumption and see how it affects a financial decision.
 
-Here are some ideas to get you started:
+## Featured project · [Unitwise](https://somiltech7374.github.io/Unitwise/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Unitwise is a free collection of ten calculators for students, households and small businesses. It runs in the browser, explains each formula and keeps your inputs on your device.
+
+Try [the break-even calculator](https://somiltech7374.github.io/Unitwise/#breakEven). Select **Compare scenarios** and lower the selling price from $50 to $45. At 150 sales, a $600 monthly profit becomes a $150 loss.
+
+[Explore the code](https://github.com/Somiltech7374/Unitwise) · [See the roadmap](https://github.com/Somiltech7374/Unitwise/blob/main/ROADMAP.md) · [Send feedback](https://github.com/Somiltech7374/Unitwise/issues/new/choose)
+
+If you try a calculation from class, I’d love to hear which step could be clearer. Please use fictional numbers in public examples.
